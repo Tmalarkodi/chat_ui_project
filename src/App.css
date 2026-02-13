@@ -1,0 +1,96 @@
+.app {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #202123;
+  color: white;
+  padding: 10px;
+}
+
+.new-chat {
+  width: 100%;
+  padding: 10px;
+  background: #10a37f;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.chat-title {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.chat-title:hover,
+.chat-title.active {
+  background: #343541;
+}
+
+/* Chat Area */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 16px;
+  max-width: 70%;
+}
+
+.message.user {
+  margin-left: auto;
+  text-align: right;
+}
+
+.message.bot {
+  text-align: left;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  gap: 6px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.send-btn {
+  background-color: #19c37d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.send-btn:hover {
+  background-color: #16a06b;
+}
+
+.send-btn.listening {
+  background-color: #28a745;
+}
